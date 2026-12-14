@@ -1,0 +1,548 @@
+:root {
+  --paper: var(--gray-1);
+  --paper-deep: var(--gray-2);
+  --stone: var(--gray-3);
+  --navy: var(--text);
+  --slate: var(--text);
+  --gold: var(--gray-4);
+  --gold-light: var(--gray-3);
+  --line: var(--gray-3);
+  --accent-red: var(--accent);
+}
+
+.app-shell {
+  color: var(--text);
+  background: var(--gray-1);
+}
+
+.skip-link {
+  position: fixed;
+  left: 8px;
+  top: -100px;
+  z-index: 1000;
+  padding: 8px 16px;
+  color: var(--text);
+  background: var(--gray-1);
+  border: 2px solid var(--text);
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+.soliman-status-bar {
+  background: var(--gray-1);
+  color: var(--text);
+  border-bottom-color: var(--gray-3);
+}
+
+.status-tag,
+.status-divider {
+  color: var(--text);
+  background: var(--gray-3);
+}
+
+.soliman-shell,
+.soliman-header,
+.site-footer,
+.lobby-hero,
+.concierge-section,
+.editorial-banner,
+.company-principles,
+.metrics-strip,
+.gallery-section,
+.editorial-cta,
+.intake-page,
+.confirmation-page,
+.source-banner,
+.history-section,
+.discovery-section,
+.certification-showcase,
+.leadership-section,
+.contact-layout,
+.contact-secondary {
+  background-color: var(--gray-1);
+}
+
+.concierge-section,
+.company-principles,
+.metrics-strip,
+.source-banner,
+.intake-page,
+.opportunity-section,
+.news-principles,
+.source-cta,
+.company-principles {
+  filter: none;
+}
+
+.concierge-section,
+.company-principles,
+.metrics-strip,
+.source-banner,
+.lobby-quickfacts,
+.service-facts,
+.news-principles,
+.source-cta,
+.focus-dialog,
+.intake-panel,
+.readiness-card,
+.checklist-item,
+.museum-feature,
+.museum-overview,
+.photo-index,
+.gallery-image figcaption,
+.employment-photo figcaption,
+.discovery-card,
+.edge-card,
+.certification-item,
+.requirements-stage,
+.upload-zone,
+.role-match,
+.readiness-callout,
+.applicant-checklist {
+  background: var(--gray-2);
+}
+
+.soliman-logo,
+.banner-crest img,
+.museum-feature-mark img,
+.museum-wordmark img,
+.leader-image img,
+.service-detail-image img,
+.employment-photo img,
+.gallery-image img,
+.hero-photo,
+.concierge-dialog-kicker img {
+  filter: none;
+  mix-blend-mode: normal;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--text) !important;
+  outline-offset: 3px;
+}
+
+.eyebrow,
+.eyebrow-index,
+.caption-rule,
+.option-number,
+.contact-label,
+.match-label,
+.readiness-pill,
+.discovery-kicker,
+.edge-label,
+.leader-title,
+.service-detail-image > span,
+.news-index,
+.museum-feature-icon,
+.museum-feature-label,
+.museum-total,
+.museum-tile-sector,
+.metric-value span,
+.process-list li::before,
+.capability-number,
+.capability-row > svg,
+.text-action,
+.button-primary,
+.header-contact,
+.footer-source,
+.concierge-note svg,
+.privacy-note svg,
+.credential-check,
+.confirmation-mark,
+.checklist-item span,
+.status-tag,
+.dialog-choice-index,
+.concierge-free-reign,
+.leader-index,
+.museum-strip-controls i {
+  color: var(--text);
+  border-color: var(--gray-4);
+  background-color: transparent;
+}
+
+.nav-link::after,
+.section-intro h1,
+.section-intro h2,
+.source-section-heading h2,
+.gallery-heading h2,
+.museum-heading h2,
+.company-principles h2,
+.editorial-cta h2,
+.source-cta h2,
+.concierge-dialog-content h1 em,
+.editorial-banner h1 em,
+.hero-copy h1 em,
+.source-banner h1 em,
+.text-action,
+.button-primary,
+.concierge-option:hover,
+.nav-link.is-active,
+.nav-link:hover,
+.header-contact:hover,
+.footer-source:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.button-primary,
+.header-contact,
+.museum-view-all,
+.museum-filters button,
+.museum-strip-controls button,
+.concierge-close,
+.dialog-close {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--text);
+}
+
+.button-primary {
+  min-height: 44px !important;
+  background: transparent !important;
+  color: var(--text) !important;
+}
+
+.button-primary:hover {
+  background: transparent !important;
+  color: var(--text) !important;
+  border-color: var(--accent) !important;
+}
+
+.button-primary:hover,
+.header-contact:hover,
+.museum-view-all:hover,
+.museum-filters button:hover,
+.museum-filters button.is-active,
+.museum-strip-controls button:hover,
+.concierge-close:hover,
+.dialog-close:hover {
+  background: transparent;
+  color: var(--text);
+  text-decoration: underline;
+  border-color: var(--accent);
+}
+
+.form-error,
+.status-tag {
+  color: var(--text);
+}
+
+.button-primary:hover,
+.header-contact:hover,
+.museum-view-all:hover,
+.museum-filters button:hover,
+.museum-strip-controls button:hover,
+.concierge-close:hover,
+.dialog-close:hover,
+.nav-link:hover,
+.concierge-option:hover,
+.museum-tile:hover,
+.text-action:hover,
+.assistant-suggestions button:hover,
+.assistant-result:hover {
+  background: transparent;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  border-color: var(--accent);
+}
+
+.app-shell {
+  position: relative;
+  overflow: visible;
+}
+
+.assistant-panel {
+  border-top: 2px solid var(--accent);
+}
+
+body {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+body,
+body * {
+  color: var(--text) !important;
+}
+
+body *::before,
+body *::after {
+  color: var(--text) !important;
+}
+
+body p,
+body li {
+  font-size: 16px !important;
+  line-height: 1.65 !important;
+}
+
+body button,
+body a,
+body label,
+body input:not([type="checkbox"]):not([type="radio"]),
+body textarea,
+body select,
+body summary,
+body small,
+body time,
+body figcaption,
+body .eyebrow,
+body .quickfact-label,
+body .footer-copy,
+body .status-tag,
+body .readiness-pill,
+body .discovery-kicker,
+body .edge-label,
+body .match-label,
+body .progress-label,
+body .metric-label,
+body .photo-index {
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+}
+
+body button {
+  min-width: 44px !important;
+  min-height: 44px !important;
+}
+
+body input:not([type="checkbox"]):not([type="radio"]),
+body select {
+  min-height: 44px;
+}
+
+body input::placeholder,
+body textarea::placeholder {
+  color: var(--text) !important;
+  opacity: 1;
+}
+
+body .text-action {
+  min-height: 44px;
+}
+
+body .profile-menu-trigger strong {
+  font-size: 16px !important;
+  line-height: 1.4 !important;
+}
+
+button {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.assistant-launcher,
+.assistant-widget.is-open .assistant-launcher,
+.assistant-compose button {
+  border-color: var(--text) !important;
+  background: transparent !important;
+  color: var(--text) !important;
+}
+
+.assistant-launcher:hover,
+.assistant-widget.is-open .assistant-launcher:hover,
+.assistant-compose button:hover {
+  background: transparent !important;
+  border-color: var(--accent) !important;
+  color: var(--text) !important;
+}
+
+::selection {
+  background: var(--gray-3);
+  color: var(--text) !important;
+}
+
+.source-section-heading,
+.gallery-heading,
+.museum-heading {
+  border-left: 3px solid var(--accent);
+  padding-left: 12px;
+}
+
+.site-header,
+.site-route,
+.site-footer,
+.focus-dialog {
+  position: relative;
+  z-index: 1;
+}
+
+.assistant-widget {
+  position: fixed !important;
+  right: 24px !important;
+  bottom: 22px !important;
+  left: auto !important;
+  z-index: 1100 !important;
+}
+
+/* Subtle visual accents for existing whitespace and interactive surfaces. */
+.lobby-hero,
+.source-banner,
+.discovery-card,
+.edge-card,
+.readiness-card,
+.impact-metric,
+.news-entry,
+.opportunity-row,
+.certification-item {
+  position: relative;
+}
+
+.discovery-card::after,
+.edge-card::after,
+.readiness-card::after,
+.impact-metric::after,
+.certification-item::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-red) 0 12%, var(--gray-4) 12% 24%, transparent 24%);
+  opacity: 0;
+  transform: scaleX(0.35);
+  transform-origin: left;
+  transition: opacity 220ms ease, transform 220ms ease;
+  pointer-events: none;
+}
+
+.discovery-card:hover::after,
+.edge-card:hover::after,
+.readiness-card:hover::after,
+.impact-metric:hover::after,
+.certification-item:hover::after {
+  opacity: 0.8;
+  transform: scaleX(1);
+}
+
+.news-entry,
+.opportunity-row,
+.sector-row,
+.timeline-card,
+.museum-feature {
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.news-entry:hover,
+.opportunity-row:hover,
+.sector-row:hover,
+.timeline-card:hover,
+.museum-feature:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-red);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+}
+
+.service-bento-item,
+.museum-tile,
+.impact-metric,
+.discovery-card,
+.edge-card,
+.readiness-card,
+.certification-item {
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease, background-color 220ms ease;
+}
+
+.service-bento-item:hover,
+.museum-tile:hover,
+.impact-metric:hover,
+.discovery-card:hover,
+.edge-card:hover,
+.readiness-card:hover,
+.certification-item:hover {
+  transform: translateY(-3px);
+}
+
+.principle-rules article:nth-child(1),
+.museum-tile:nth-child(3n + 1) .museum-tile-sector,
+.news-filters button.is-active,
+.role-filters button.is-active {
+  border-bottom: 2px solid var(--accent-red);
+}
+
+.principle-rules article:nth-child(2),
+.museum-tile:nth-child(3n + 2) .museum-tile-sector,
+.museum-filters button.is-active {
+  border-bottom: 2px solid var(--gray-4);
+}
+
+.principle-rules article:nth-child(3),
+.museum-tile:nth-child(3n) .museum-tile-sector,
+.impact-timeline-list article:nth-child(3n) strong {
+  border-bottom: 2px solid var(--accent-red);
+}
+
+@media (max-width: 740px) {
+  .assistant-widget {
+    position: static !important;
+    inset: auto !important;
+    width: 100%;
+    padding: 0 13px 16px;
+  }
+
+  .assistant-widget .assistant-launcher {
+    align-self: flex-end;
+  }
+
+  .assistant-widget .assistant-panel {
+    width: 100%;
+    max-width: 440px;
+  }
+}
+
+.museum-strip-controls i,
+.caption-rule,
+.concierge-note svg,
+.hero-caption .caption-rule {
+  color: var(--accent-red);
+  background: var(--accent-red);
+}
+
+.process-list ol li::before {
+  color: var(--accent-red);
+  background: transparent;
+}
+
+.applicant-checklist ul,
+.requirements-stage ul,
+.process-list ul,
+.news-principles ul,
+.sector-row ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.applicant-checklist li,
+.requirements-stage li,
+.process-list ul li,
+.news-principles li,
+.sector-row li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.applicant-checklist li::before,
+.requirements-stage li::before,
+.process-list ul li::before,
+.news-principles li::before,
+.sector-row li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-red);
+  transform: translateY(-50%);
+}

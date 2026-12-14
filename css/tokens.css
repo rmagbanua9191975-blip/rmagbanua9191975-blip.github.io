@@ -1,0 +1,19 @@
+:root {
+  --gray-1: #F4F4F4;
+  --gray-2: #E6E6E6;
+  --gray-3: #CFCFCF;
+  --gray-4: #A8A8A8;
+  --text: #000000;
+  --accent: #F20025;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+
+  --border-1: 1px;
+  --border-2: 2px;
+  --focus-ring: 2px;
+}

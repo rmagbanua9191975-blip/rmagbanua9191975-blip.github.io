@@ -1,0 +1,217 @@
+SOLIMAN SECURITY SERVICES, INC. | FACTUAL FAQ
+
+Page 1
+
+Soliman Security Services, Inc.
+
+Company, Service Delivery &amp; Securitas Partnership FAQ
+Consolidated from the Service Delivery Overview and the October 2026 CPP Partnership
+Briefing.
+Basis of this document. This FAQ summarizes the two supplied documents; it is not an independent verification of their
+claims. Company statistics and client headcounts are reported figures, service measures are targets rather than
+demonstrated results, and roadmap dates and meeting actions are plans rather than completed commitments. The
+supplied briefing does not define “CPP,” so the abbreviation is retained without expansion.
+
+1. Company Background &amp; Leadership
+1. What is Soliman Security Services, Inc. (SSSI)?
+SSSI is a Philippine security service provider. Its stated approach is to act as a security partner that helps protect life and
+property, strengthen business resilience, and maintain safe, productive environments. Its vision extends beyond guard
+deployment to full-service business protection solutions. [1, 2]
+2. When was the company established, and what scale is reported?
+The briefing states that Macario J. Soliman founded the business in 1957. As of the October 2026 briefing, it reports 69
+years of service, 3,700 active personnel, and 20.0 million service hours delivered. No reporting period is specified for the
+service-hours figure. The briefing describes Soliman as the Philippines’ oldest or longest-serving guard agency; that
+description has not been independently verified here. [2, slides 6–7]
+3. Who leads the company and its security operations?
+Teresita L. Soliman is identified as President and CEO, with leadership since 1987 reported in the corporate background.
+John dos Santos joined the Soliman Group in January 2026 as Security Operations, Policy and Compliance Leader and BCP
+Program Manager. His reported background includes 28 years with IBM Corporate Security, 22 years in US Air Force
+Security and Counterintelligence, and 35 years residing in the Philippines. Project experience listed includes Equinix
+mobilization, Asian Development Bank, and security and back-office transformation. [2, slides 3–5, 7]
+4. How is the group organized?
+The briefing describes a six-entity group comprising the original security business and five additions shown below. The
+organization chart also identifies executive leadership, operating companies, administration, procurement, IT, motorpool,
+HR and training, finance and accounting, and operations management. Specialist functions include executive protection,
+emergency programs and safety, investigations, inspectorate, and security monitoring. [2, slides 5, 7]
+Group entity / business Year shown Reported role
+Soliman Security Services, Inc. 1957 Original security business
+Shields Security 1995 Acquired; formerly Pinkerton;
+specialized operations
+Training School 2004 Established; TESDA-accredited
+
+security education
+ESoliman Integrated 2014 Launched; integrated security
+
+solutions
+
+SOLIMAN SECURITY SERVICES, INC. | FACTUAL FAQ
+
+Page 2
+EP Soliman Manpower 2016 Established; manpower and workforce
+
+solutions
+
+Soliman Car Rental 2018 Established; fleet and transportation
+
+support
+
+2. Service Scope &amp; Delivery Model
+5. Are services standardized or tailored to each client?
+The service categories are standardized, but individual programs are tailored to client operations, specific requirements,
+identified risks, compliance obligations, and the operational environment. SSSI first works with the client to understand its
+operations, threats, and security needs. [1; 2, slide 8]
+6. What does the People, Process and Technology approach mean?
+People refers to trained, licensed and motivated security practitioners. Process includes actionable standard operating
+procedures (SOPs), post orders and escalation matrices. Technology includes CCTV, video analytics, guard-tour systems and
+digital dashboards. The three elements form the basis of the client’s Security and Emergency Management Program. [1]
+7. What core services are offered?
+The overview lists security personnel, supervision, emergency response and executive protection; 24/7 CCTV monitoring,
+Security Operations Centre (SOC) support and radio communications; security assessments, crime-trend analysis and
+sustainability support; and digital dashboards, dedicated account management and relief-guard guarantees. The documents
+do not specify the detailed contractual conditions for those guarantees. [1]
+8. What additional advisory and program-management capabilities are described?
+The briefing lists client needs assessments; request-for-proposal (RFP) preparation, including scope and vendor evaluation
+criteria; project and program management; investigations; compliance oversight and client audit preparation; training and
+competency development; risk assessments; and site reviews and security surveys. [2, slide 8]
+9. What security technology and information-management capabilities are described?
+Capabilities include access control, CCTV, perimeter protection, guard deployment management, SOC monitoring and alert
+management, SLA/KPI dashboards, NFC-enabled patrol checkpoint tracking, patrol exception reporting, security technology
+reviews, and data and evidence management. Evidence controls include chain of custody, CCTV records and investigation
+data integrity. These are listed capabilities, not confirmation that every client site has each system deployed. [2, slide 8]
+10. How is a new engagement mobilized?
+The briefing uses four phases based on the Plan–Do–Check–Act (PDCA) cycle. Phase 0 is pre-award evaluation and
+understanding requirements. Phase 1 covers project and operational planning, mobilization, gap analysis and initial
+program deployment. Phase 2 covers implementation and adjustment of security, emergency and compliance programs,
+SLA/KPI management, and testing. Phase 3 is steady-state operation and continuous improvement, with lessons feeding
+back into planning. [2, slide 9]
+11. How are service expectations agreed?
+The overview states that proposed security and emergency management programs, service-level agreements (SLAs) and
+key performance indicators (KPIs) should be clear, unambiguous, achievable, effective and mutually agreed before contract
+signing. Actual client obligations therefore depend on the agreed scope and contract. [1]
+
+SOLIMAN SECURITY SERVICES, INC. | FACTUAL FAQ
+
+Page 3
+
+3. Emergency Preparedness &amp; Professional Duties
+12. How does SSSI support emergency preparedness and business continuity?
+SSSI describes manpower contingency plans and site-specific support for disruptions such as typhoons, earthquakes, floods
+and transport strikes. Support includes emergency planning, evacuation coordination, client business continuity planning
+(BCP), security staffing and emergency security response. [1; 2, slide 8]
+13. What drills, emergency assistance and threat information are available?
+The overview lists support for fire, earthquake, workplace-threat and evacuation exercises; police and fire liaison; and
+support to client emergency and crisis management teams where applicable. It also lists monthly scam and fraud advisories,
+weather alerts and emerging-threat analysis, as required and tailored to the client’s information and intelligence needs. [1]
+14. How are incidents handled and improvements tracked?
+The briefing describes the incident-management sequence as detection, assessment, response, escalation, containment,
+investigation, reporting and improvement. Corrective and Preventive Action (CAPA) includes root-cause analysis, action
+tracking and closure verification. [2, slide 8]
+15. Can guards be assigned non-core duties?
+The overview states that Soliman personnel will not be deployed to non-core security and emergency tasks. It cites a
+PNP–SOSIA memorandum advisory dated December 14, 2023 and lists examples including parking-attendant duties,
+service-crew work, lost-and-found functions, facility lock-and-key control programs and package checking. This FAQ reports
+the overview’s position and citation; the underlying advisory was not supplied or independently reviewed. [1]
+
+4. Performance Standards
+16. What SLA and KPI targets are listed?
+The service overview provides the targets below. These are stated performance expectations, not evidence of achieved
+performance, and should be read together with the requirement for client-specific agreement before contract signing. [1]
+Performance area Stated target Measurement frequency
+Guard attendance 99.8% Daily report
+Initial incident reporting 100% within 30 minutes Real-time
+Full investigation report Within 24 hours Per incident
+Client satisfaction rating At least 95% Quarterly survey
+Training compliance 100% Annual verification
+
+17. How is performance monitored and improved?
+The documents describe digital dashboards, SLA tracking and management reporting, testing and evaluation, patrol-
+compliance monitoring, client feedback, corrective action and PDCA-based continuous improvement. No actual
+performance results or client survey scores are supplied. [1; 2, slides 8–9, 13]
+
+5. Securitas Partnership &amp; Client Portfolio
+18. What is the purpose of the CPP partnership briefing?
+
+SOLIMAN SECURITY SERVICES, INC. | FACTUAL FAQ
+
+Page 4
+The October 2026 briefing is addressed to Securitas leadership. Its six agenda topics are team and strategy; the current CPP
+partnership, ongoing engagements and client portfolio; growth and 2027 requirements; service-delivery feedback and
+operational improvements; new business; and alignment on expectations, priorities and next steps. [2, slides 1–2]
+19. Which industry sectors are listed?
+The briefing identifies diplomatic and international organizations, education, logistics and manufacturing, pharmaceutical
+and power businesses, and business process outsourcing (BPO). It specifically notes 24/7 coverage for BPO operations. [2,
+slide 11]
+20. Which clients and staffing figures are reported?
+The briefing labels the following as a representative portfolio under the active CPP partnership. It explicitly states that
+headcounts are reported figures and that the final portfolio is to be confirmed at the meeting. They should not be treated
+as a verified current deployment roster. [2, slide 11]
+Client as listed Location Reported headcount
+Bloomberg Phils Manila 1
+Amazon Operation Services Phils Inc. Manila and Cebu 109
+Novartis Manila 3
+IBM Philippines Manila and Quezon City 43
+Dell Philippines Makati 1
+HPE Makati 3
+Equinix Carmona 22
+
+21. What service-delivery feedback or new business has been confirmed?
+The briefing identifies service-delivery feedback, operational improvements and new business as discussion topics. It does
+not provide documented Securitas feedback findings, agreed corrective actions, newly awarded contracts or confirmed
+partnership expansion decisions. [2, slides 2, 12–13]
+
+6. Transformation, Growth &amp; Next Steps
+22. What internal transformation is underway?
+The briefing describes a two-year internal transformation of security operations and back-office operations. Related
+priorities include strengthening critical roles, recruiting and retaining qualified personnel, and developing the company’s
+position as a full-service business protection solutions provider rather than only a guard provider. [2, slides 10, 12]
+23. What is the ISO roadmap?
+The briefing states that ISO 9001 quality-management certification is underway with BSI for 2026–2027. It identifies ISO
+22301 business continuity management implementation as the next step for 2027 and ISO 18788 security operations
+management system implementation for 2028. These are roadmap statements; the supplied files do not establish that
+certification has been achieved. [2, slides 10, 12]
+24. What growth opportunities are identified?
+The briefing identifies expanded guarding in logistics, pharmaceutical and BPO sectors; technology-enabled solutions
+through in-house development; an ACI partnership for client technology consulting; and supply-chain security. These are
+
+SOLIMAN SECURITY SERVICES, INC. | FACTUAL FAQ
+
+Page 5
+stated opportunity areas, not evidence of completed expansion or awarded business. ACI is not expanded in the supplied
+text. [2, slide 12]
+25. What are the proposed 2027 priorities and staffing needs?
+Proposed priorities include ISO standards implementation, internal business and operations transformation, attracting
+young talented professionals, and updating the company’s image toward full-service business protection. Staffing needs
+include identifying “single deep” key positions and recruiting and retaining qualified personnel to strengthen critical back-
+office and operational roles. The briefing states that 2027 priorities and requirements are to be discussed and confirmed; it
+provides no approved hiring numbers, budgets or detailed resource plan. [2, slide 12]
+26. What follow-up actions and owners are proposed?
+The closing slide proposes the actions below. The supplied material does not record completion, named individual action
+owners or agreed due dates. [2, slide 13]
+Proposed action Owner shown
+Confirm outcomes and agreements for future initiatives in
+writing
+
+Both parties
+
+Provide 2027 business priorities and staffing/resource
+requirements
+
+Soliman
+Share service-delivery feedback documentation to inform
+improvements
+
+Securitas
+Schedule a follow-up review to track agreed actions Both parties
+
+27. What information needs clarification before external use?
+Confirm the final client portfolio and headcounts, the reporting period for service hours, current ISO progress, approved
+2027 priorities and resource requirements, contractual service targets, and meeting outcomes. Leadership titles also need
+reconciliation: the briefing identifies Teresita L. Soliman as President and CEO on slides 3 and 13, while the organization
+chart on slide 5 labels her Chief Operating Officer and separately lists her as President and General Manager of SSSI. The
+primary regulatory advisory should be reviewed before relying on the source’s summary of permitted guard duties. [1; 2]
+
+Source Documents
+[1] v1 Soliman Security Service Delivery Overview (1).docx — “Service Delivery Overview &amp; Approach,” sections 1–6.
+[2] v3 Securitas–Soliman CPP Partnership Briefing (1).pptx — October 2026, slides 1–13.
+References identify the supplied source material supporting each answer. No external research or independent validation was
+performed.

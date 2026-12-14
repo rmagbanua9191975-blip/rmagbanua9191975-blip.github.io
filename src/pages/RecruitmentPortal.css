@@ -1,0 +1,592 @@
+.recruitment-portal {
+  background: var(--gray-1);
+  color: var(--text);
+  min-height: 65vh;
+  padding: clamp(24px, 5vw, 64px) 20px;
+}
+
+.portal-inner {
+  margin: 0 auto;
+  max-width: 1180px;
+  min-width: 0;
+  width: 100%;
+}
+
+.portal-heading {
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 28px;
+  padding-bottom: 22px;
+}
+
+.portal-heading h1,
+.portal-panel h2 {
+  color: var(--text);
+  margin: 0 0 12px;
+}
+
+.portal-heading > p:not(.portal-kicker) {
+  max-width: 720px;
+}
+
+.portal-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  margin: 0 0 8px;
+}
+
+.portal-auth-grid,
+.portal-content {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-width: 0;
+}
+
+.portal-content {
+  grid-template-columns: 1fr;
+}
+
+.portal-content > .portal-panel:nth-child(even) {
+  background: var(--gray-2);
+}
+
+.portal-panel,
+.portal-application {
+  background: var(--gray-1);
+  border: 1px solid var(--gray-3);
+  min-width: 0;
+  padding: clamp(16px, 3vw, 28px);
+}
+
+.portal-panel h2 {
+  font-size: 1.35rem;
+}
+
+.portal-admin-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.portal-admin-navigation button {
+  align-items: center;
+  background: var(--gray-1);
+  border: 1px solid var(--text);
+  color: var(--text);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-weight: 700;
+  gap: 10px;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 10px 14px;
+}
+
+.portal-admin-navigation button[aria-pressed="true"] {
+  border-width: 2px;
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.portal-admin-navigation button span {
+  border-left: 1px solid var(--gray-4);
+  min-width: 24px;
+  padding-left: 10px;
+  text-align: center;
+}
+
+.portal-admin-hint {
+  margin: -4px 0 18px;
+}
+
+.portal-admin-details {
+  border-top: 1px solid var(--gray-3);
+  margin-top: 14px;
+}
+
+.portal-admin-details > summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 12px 0;
+}
+
+.portal-admin-details[open] > summary {
+  margin-bottom: 12px;
+}
+
+.portal-admin-details-content {
+  min-width: 0;
+}
+
+.portal-tab-row,
+.portal-user-row,
+.portal-section-title,
+.portal-application-title,
+.portal-document-heading,
+.portal-message > div {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.portal-tab-row {
+  border-bottom: 1px solid var(--gray-3);
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+
+.portal-tab-row button,
+.portal-primary,
+.portal-secondary,
+.portal-demo-accounts button,
+.portal-text-button {
+  background: transparent;
+  border: 1px solid var(--text);
+  color: var(--text);
+  cursor: pointer;
+  font: inherit;
+  min-height: 44px;
+  padding: 10px 14px;
+}
+
+.portal-tab-row button.is-selected,
+.portal-primary {
+  border: 2px solid var(--text);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  font-weight: 700;
+}
+
+.portal-secondary {
+  border-style: dashed;
+}
+
+.portal-text-button {
+  border: 0;
+  min-height: 44px;
+  padding-left: 0;
+  text-decoration: underline;
+}
+
+.portal-form {
+  display: grid;
+  gap: 14px;
+  margin: 16px 0;
+  min-width: 0;
+}
+
+.portal-form label,
+.portal-document label,
+.portal-interview-invite label,
+.portal-check-row label,
+.portal-panel > label {
+  display: grid;
+  font-weight: 600;
+  gap: 6px;
+  min-width: 0;
+}
+
+.portal-form input:not([type="checkbox"]),
+.portal-form select,
+.portal-form textarea,
+.portal-document input,
+.portal-interview-invite input,
+.portal-check-row input,
+.portal-check-row select,
+.portal-check-row textarea,
+.portal-panel > label select {
+  background: var(--gray-1);
+  border: 1px solid var(--gray-4);
+  border-radius: 0;
+  color: var(--text);
+  font: inherit;
+  min-height: 44px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 9px 10px;
+  width: 100%;
+}
+
+.portal-form textarea,
+.portal-check-row textarea {
+  min-height: 80px;
+}
+
+.portal-checkbox {
+  align-items: start;
+  display: flex !important;
+  font-weight: 400 !important;
+  gap: 10px !important;
+}
+
+.portal-checkbox input {
+  height: 20px;
+  margin: 2px 0 0;
+  width: 20px;
+}
+
+.portal-demo-accounts {
+  border-top: 1px solid var(--gray-3);
+  display: grid;
+  gap: 8px;
+  margin-top: 22px;
+  padding-top: 16px;
+}
+
+.portal-demo-accounts h3,
+.portal-demo-accounts p {
+  margin: 0;
+}
+
+.portal-demo-accounts small {
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+.portal-explainer {
+  background: var(--gray-2);
+}
+
+.portal-explainer ol {
+  columns: 2;
+  padding-left: 20px;
+}
+
+.portal-explainer li {
+  break-inside: avoid;
+  margin: 0 0 8px;
+}
+
+.portal-alerts:empty {
+  display: none;
+}
+
+.portal-alert {
+  border: 1px solid var(--gray-4);
+  margin: 0 0 16px;
+  padding: 12px 14px;
+}
+
+.portal-error {
+  border-style: dashed;
+}
+
+.portal-notice {
+  border-width: 2px;
+}
+
+.portal-dashboard-heading {
+  display: grid;
+  gap: 6px;
+}
+
+.portal-user-row {
+  justify-content: flex-start;
+}
+
+.portal-section-title {
+  margin-bottom: 18px;
+}
+
+.portal-section-title h2 {
+  margin: 0;
+}
+
+.portal-application-list {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.portal-application {
+  padding: 20px;
+}
+
+.portal-application-list > .portal-application:nth-child(odd) {
+  background: var(--gray-2);
+}
+
+.portal-application-list > .portal-application:nth-child(even) {
+  background: var(--gray-1);
+}
+
+.portal-application-title > div,
+.portal-subpanel,
+.portal-document-list,
+.portal-document,
+.portal-message-list {
+  min-width: 0;
+}
+
+.portal-application-title h3 {
+  margin: 0 0 4px;
+}
+
+.portal-application-title p {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+.portal-status {
+  align-items: center;
+  border: 1px solid var(--gray-4);
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  line-height: 1.3;
+  padding: 6px 9px;
+  text-transform: capitalize;
+}
+
+.portal-status-hired,
+.portal-status-verified,
+.portal-status-clear,
+.portal-status-offer_accepted {
+  border-width: 2px;
+}
+
+.portal-status-not_selected,
+.portal-status-withdrawn,
+.portal-status-offer_declined,
+.portal-status-rejected,
+.portal-status-reupload,
+.portal-status-requires_review,
+.portal-status-unable_to_verify {
+  border-style: dashed;
+}
+
+.portal-tracker {
+  display: flex;
+  gap: 0;
+  list-style: none;
+  margin: 18px 0;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  padding: 0 0 8px;
+  width: 100%;
+}
+
+.portal-tracker li {
+  align-items: center;
+  border-bottom: 1px solid var(--gray-4);
+  display: flex;
+  flex: 0 0 138px;
+  font-size: 0.78rem;
+  gap: 7px;
+  min-height: 48px;
+  padding: 6px;
+}
+
+.portal-tracker li.is-current {
+  border-bottom: 2px solid var(--accent);
+  font-weight: 700;
+}
+
+.portal-tracker li.is-complete {
+  border-bottom-style: double;
+}
+
+.portal-tracker li span:last-child {
+  line-height: 1.25;
+}
+
+.portal-next-step {
+  margin: 10px 0;
+}
+
+.portal-subpanel {
+  background: var(--gray-2);
+  border: 1px solid var(--gray-3);
+  margin-top: 16px;
+  padding: 16px;
+}
+
+.portal-subpanel h4 {
+  font-size: 1rem;
+  margin: 0 0 12px;
+}
+
+.portal-actions,
+.portal-interview-invite {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-width: 0;
+}
+
+.portal-actions button,
+.portal-interview-invite button,
+.portal-form > button {
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.portal-interview-invite {
+  align-items: end;
+}
+
+.portal-interview-invite label {
+  flex: 1 1 180px;
+}
+
+.portal-document-list {
+  display: grid;
+  gap: 12px;
+}
+
+.portal-document {
+  background: var(--gray-1);
+  border: 1px solid var(--gray-3);
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+}
+
+.portal-document p {
+  margin: 0;
+}
+
+.portal-document-reason {
+  border-left: 2px dashed var(--accent);
+  padding-left: 10px;
+}
+
+.portal-check-row {
+  border-bottom: 1px solid var(--gray-3);
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 12px 0;
+  padding: 12px 0;
+}
+
+.portal-check-row > strong,
+.portal-check-row button {
+  grid-column: 1 / -1;
+}
+
+.portal-details {
+  display: grid;
+  gap: 8px 14px;
+  grid-template-columns: minmax(0, 0.3fr) minmax(0, 1fr);
+}
+
+.portal-details dt {
+  font-weight: 700;
+}
+
+.portal-details dd {
+  margin: 0;
+}
+
+.portal-inline-status {
+  border: 1px solid var(--gray-4);
+  padding: 8px;
+}
+
+.portal-history {
+  border-top: 1px solid var(--gray-3);
+  margin-top: 16px;
+  padding-top: 12px;
+}
+
+.portal-history summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+  padding-top: 10px;
+}
+
+.portal-history li {
+  margin: 10px 0;
+}
+
+.portal-history li span {
+  display: block;
+  font-size: 0.85rem;
+}
+
+.portal-history li p {
+  margin: 5px 0;
+}
+
+.portal-message-list {
+  display: grid;
+  gap: 12px;
+}
+
+.portal-message {
+  border-bottom: 1px solid var(--gray-3);
+  min-width: 0;
+  padding-bottom: 12px;
+}
+
+.portal-message p {
+  white-space: pre-line;
+}
+
+.portal-empty {
+  border: 1px dashed var(--gray-4);
+  padding: 18px;
+}
+
+.recruitment-portal button:focus-visible,
+.recruitment-portal input:focus-visible,
+.recruitment-portal select:focus-visible,
+.recruitment-portal textarea:focus-visible,
+.recruitment-portal details > summary:focus-visible,
+.recruitment-portal summary:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+.recruitment-portal button:hover {
+  border-color: var(--accent);
+}
+
+.recruitment-portal button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+@media (max-width: 720px) {
+  .portal-auth-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-panel,
+  .portal-application {
+    padding: 16px;
+  }
+
+  .portal-explainer ol {
+    columns: 1;
+  }
+
+  .portal-application-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .portal-check-row {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-check-row > strong,
+  .portal-check-row button {
+    grid-column: auto;
+  }
+
+  .portal-interview-invite label {
+    flex-basis: 100%;
+  }
+
+  .portal-details {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

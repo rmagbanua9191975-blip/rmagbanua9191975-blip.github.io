@@ -1,0 +1,165 @@
+.chatbot-launcher {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1250;
+  width: 56px;
+  height: 56px;
+  border: 2px solid var(--text);
+  border-radius: 50%;
+  background: var(--gray-4);
+  color: var(--text);
+  font-weight: 700;
+  box-shadow: 0 2px 0 var(--gray-4);
+}
+
+.chatbot-window {
+  position: fixed;
+  right: 16px;
+  bottom: 84px;
+  z-index: 1250;
+  width: min(380px, calc(100vw - 32px));
+  max-height: min(620px, calc(100vh - 120px));
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  background: var(--gray-1);
+  border: 2px solid var(--gray-4);
+  border-top: 3px solid var(--accent);
+  box-shadow: 6px 6px 0 var(--gray-3);
+}
+
+.chatbot-window[hidden],
+.chatbot-messages[hidden] {
+  display: none;
+}
+
+.chatbot-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 56px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--gray-4);
+  background: var(--gray-2);
+}
+
+.chatbot-header h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.chatbot-header button,
+.chatbot-clear,
+.chatbot-chips button,
+.chatbot-input button,
+.chatbot-answer-link {
+  min-height: 44px;
+}
+
+.chatbot-messages {
+  min-height: 220px;
+  max-height: 360px;
+  overflow-y: auto;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 12px;
+  background: var(--gray-1);
+}
+
+.chatbot-message {
+  max-width: 88%;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-4);
+  color: var(--text);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.chatbot-message.bot {
+  justify-self: start;
+  background: var(--gray-2);
+}
+
+.chatbot-message.user {
+  justify-self: end;
+  background: var(--gray-3);
+}
+
+.chatbot-answer-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--text);
+  background: var(--gray-4);
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.chatbot-chips {
+  display: flex;
+  gap: 6px;
+  padding: 8px 12px;
+  overflow-x: auto;
+  border-top: 1px solid var(--gray-4);
+}
+
+.chatbot-chips button {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border: 1px solid var(--gray-4);
+  background: var(--gray-2);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.chatbot-input {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  padding: 8px 12px 12px;
+  border-top: 1px solid var(--gray-4);
+}
+
+.chatbot-input input {
+  min-width: 0;
+}
+
+.chatbot-clear {
+  border: 0;
+  border-left: 1px solid var(--gray-4);
+  background: transparent;
+  color: var(--text);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .chatbot-window {
+    left: 8px;
+    right: 8px;
+    bottom: 80px;
+    width: calc(100vw - 16px);
+    max-height: calc(100vh - 96px);
+  }
+
+  .chatbot-launcher {
+    right: 8px;
+    bottom: 8px;
+  }
+
+  .chatbot-messages {
+    max-height: 300px;
+  }
+}
+
+@media print {
+  .chatbot-launcher,
+  .chatbot-window {
+    display: none !important;
+  }
+}
